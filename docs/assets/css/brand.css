@@ -297,16 +297,16 @@ body,
 }
 
 /* User guide: equal first-level rows and a clear pause after the heading. */
-.md-sidebar--primary nav[aria-labelledby="__nav_3_label"] > .md-nav__title {
+.md-sidebar--primary nav[aria-labelledby="__nav_2_label"] > .md-nav__title {
   padding-bottom: 0.65rem;
   margin-bottom: 0.5rem;
 }
-.md-sidebar--primary nav[aria-labelledby="__nav_3_label"] > .md-nav__list > .md-nav__item {
+.md-sidebar--primary nav[aria-labelledby="__nav_2_label"] > .md-nav__list > .md-nav__item {
   margin: 0 !important;
   padding: 0 !important;
 }
-.md-sidebar--primary nav[aria-labelledby="__nav_3_label"] > .md-nav__list > .md-nav__item > a.md-nav__link,
-.md-sidebar--primary nav[aria-labelledby="__nav_3_label"] > .md-nav__list > .md-nav__item > label.md-nav__link {
+.md-sidebar--primary nav[aria-labelledby="__nav_2_label"] > .md-nav__list > .md-nav__item > a.md-nav__link,
+.md-sidebar--primary nav[aria-labelledby="__nav_2_label"] > .md-nav__list > .md-nav__item > label.md-nav__link {
   color: var(--md-default-fg-color);
   display: flex;
   align-items: center;
@@ -319,7 +319,7 @@ body,
 }
 
 /* The AI group has its own compact, indented rail. */
-.md-sidebar--primary nav[aria-labelledby="__nav_3_2_label"] {
+.md-sidebar--primary nav[aria-labelledby="__nav_2_2_label"] {
   border-left: 2px solid var(--timely-primary-100);
   background: var(--timely-gray-50);
   border-radius: 0 8px 8px 0;
@@ -327,20 +327,20 @@ body,
   padding: 0.18rem 0.25rem 0.18rem 0.45rem;
 }
 /* Collapsed: drop the rail's own box so no empty gap is left under the label. */
-.md-sidebar--primary #__nav_3_2:not(:checked) ~ nav[aria-labelledby="__nav_3_2_label"] {
+.md-sidebar--primary #__nav_2_2:not(:checked) ~ nav[aria-labelledby="__nav_2_2_label"] {
   margin: 0 !important;
   padding: 0 !important;
   border-left-width: 0;
   background: transparent;
 }
-.md-sidebar--primary #__nav_3_2:not(:checked) ~ nav[aria-labelledby="__nav_3_2_label"] > .md-nav__list {
+.md-sidebar--primary #__nav_2_2:not(:checked) ~ nav[aria-labelledby="__nav_2_2_label"] > .md-nav__list {
   padding: 0 !important;
 }
-.md-sidebar--primary nav[aria-labelledby="__nav_3_2_label"] > .md-nav__list > .md-nav__item {
+.md-sidebar--primary nav[aria-labelledby="__nav_2_2_label"] > .md-nav__list > .md-nav__item {
   margin: 0 !important;
   padding: 0 !important;
 }
-.md-sidebar--primary nav[aria-labelledby="__nav_3_2_label"] > .md-nav__list > .md-nav__item > a.md-nav__link {
+.md-sidebar--primary nav[aria-labelledby="__nav_2_2_label"] > .md-nav__list > .md-nav__item > a.md-nav__link {
   font-size: 0.74rem;
   line-height: 1.35;
   margin: 0 !important;
@@ -348,10 +348,10 @@ body,
 }
 
 /* Show that Timely AI can be expanded or collapsed. */
-.md-sidebar--primary label[for="__nav_3_2"] > .md-nav__icon {
+.md-sidebar--primary label[for="__nav_2_2"] > .md-nav__icon {
   display: none;
 }
-.md-sidebar--primary label[for="__nav_3_2"]::after {
+.md-sidebar--primary label[for="__nav_2_2"]::after {
   content: "";
   width: 0.38rem;
   height: 0.38rem;
@@ -360,7 +360,7 @@ body,
   margin-left: auto;
   transform: rotate(45deg);
 }
-.md-sidebar--primary #__nav_3_2:not(:checked) + label.md-nav__link::after {
+.md-sidebar--primary #__nav_2_2:not(:checked) + label.md-nav__link::after {
   transform: rotate(-45deg);
 }
 /* The active page link is enough; hide its duplicate TOC toggle label. */
@@ -700,11 +700,11 @@ body,
  * 좌측 'AI' 그룹 레일, 우측 목차 레일, overview 번호/박스, 이미지 자리(placeholder).
  * ======================================================================== */
 /* 좌측 'AI' 그룹 하위 링크 글자색 → 테마 글자색(보라 제거) */
-.md-sidebar--primary nav[aria-labelledby="__nav_3_2_label"] a.md-nav__link {
+.md-sidebar--primary nav[aria-labelledby="__nav_2_2_label"] a.md-nav__link {
   color: var(--md-default-fg-color) !important;
 }
 /* 레일/테두리 → 중립 회색 */
-.md-sidebar--primary nav[aria-labelledby="__nav_3_2_label"],
+.md-sidebar--primary nav[aria-labelledby="__nav_2_2_label"],
 .timely-guide .md-sidebar--secondary .md-nav--secondary > .md-nav__list > .md-nav__item > .md-nav,
 .md-typeset .overview-guide > .overview-step {
   border-left-color: var(--timely-gray-200);
@@ -727,7 +727,7 @@ body,
 }
 
 /* 다크 모드 보정: 밝은 회색 박스 → 다크 톤, 번호/제목 → 밝게 */
-[data-md-color-scheme="slate"] .md-sidebar--primary nav[aria-labelledby="__nav_3_2_label"] {
+[data-md-color-scheme="slate"] .md-sidebar--primary nav[aria-labelledby="__nav_2_2_label"] {
   background: rgba(255, 255, 255, 0.04);
   border-left-color: #3a3d40;
 }
@@ -771,14 +771,14 @@ body,
 
 /* 'AI' 그룹 토글: 박스(배경+둥근모서리) 제거 → 얇은 세로 가이드 라인 + 들여쓰기만.
  * 깔끔한 계층 표현으로 변경. (라이트/다크 공통) */
-.md-sidebar--primary nav[aria-labelledby="__nav_3_2_label"] {
+.md-sidebar--primary nav[aria-labelledby="__nav_2_2_label"] {
   background: transparent !important;
   border-radius: 0 !important;
   border-left-width: 1px;
   padding: 0.05rem 0 0.05rem 0.7rem;
   margin: 0.05rem 0 0.25rem 0.55rem !important;
 }
-[data-md-color-scheme="slate"] .md-sidebar--primary nav[aria-labelledby="__nav_3_2_label"] {
+[data-md-color-scheme="slate"] .md-sidebar--primary nav[aria-labelledby="__nav_2_2_label"] {
   background: transparent !important;
 }
 
@@ -787,19 +787,19 @@ body,
 .md-typeset .table-center .md-typeset__table { display: inline-block; }
 
 /* ===========================================================================
- * 어드민 가이드 좌측 사이드바 — 유저 가이드(__nav_3)와 동일한 리듬 (__nav_2).
+ * 어드민 가이드 좌측 사이드바 — 유저 가이드(__nav_2)와 동일한 리듬 (__nav_3).
  * 제목과 첫 섹션(시작하기)이 겹치던 문제도 해결.
  * ======================================================================== */
-.md-sidebar--primary nav[aria-labelledby="__nav_2_label"] > .md-nav__title {
+.md-sidebar--primary nav[aria-labelledby="__nav_3_label"] > .md-nav__title {
   padding-bottom: 0.65rem;
   margin-bottom: 0.5rem;
 }
-.md-sidebar--primary nav[aria-labelledby="__nav_2_label"] > .md-nav__list > .md-nav__item {
+.md-sidebar--primary nav[aria-labelledby="__nav_3_label"] > .md-nav__list > .md-nav__item {
   margin: 0 !important;
   padding: 0 !important;
 }
-.md-sidebar--primary nav[aria-labelledby="__nav_2_label"] > .md-nav__list > .md-nav__item > a.md-nav__link,
-.md-sidebar--primary nav[aria-labelledby="__nav_2_label"] > .md-nav__list > .md-nav__item > label.md-nav__link {
+.md-sidebar--primary nav[aria-labelledby="__nav_3_label"] > .md-nav__list > .md-nav__item > a.md-nav__link,
+.md-sidebar--primary nav[aria-labelledby="__nav_3_label"] > .md-nav__list > .md-nav__item > label.md-nav__link {
   color: var(--md-default-fg-color);
   display: flex;
   align-items: center;
@@ -813,24 +813,24 @@ body,
 }
 /* 하위 메뉴가 있는 그룹(예: 유저 관리): 얇은 세로 선 + 들여쓰기.
  * 메뉴 순서가 바뀌어도 깨지지 않게 번호(id) 대신 구조로 지정. */
-.md-sidebar--primary nav[aria-labelledby="__nav_2_label"] > .md-nav__list > .md-nav__item--nested > nav.md-nav {
+.md-sidebar--primary nav[aria-labelledby="__nav_3_label"] > .md-nav__list > .md-nav__item--nested > nav.md-nav {
   border-left: 1px solid var(--timely-gray-200);
   margin: 0.05rem 0 0.25rem 0.55rem !important;
   padding: 0.05rem 0 0.05rem 0.7rem;
 }
-.md-sidebar--primary nav[aria-labelledby="__nav_2_label"] > .md-nav__list > .md-nav__item--nested > input.md-nav__toggle:not(:checked) ~ nav.md-nav {
+.md-sidebar--primary nav[aria-labelledby="__nav_3_label"] > .md-nav__list > .md-nav__item--nested > input.md-nav__toggle:not(:checked) ~ nav.md-nav {
   margin: 0 !important;
   padding: 0 !important;
   border-left-width: 0;
 }
-.md-sidebar--primary nav[aria-labelledby="__nav_2_label"] > .md-nav__list > .md-nav__item--nested > input.md-nav__toggle:not(:checked) ~ nav.md-nav > .md-nav__list {
+.md-sidebar--primary nav[aria-labelledby="__nav_3_label"] > .md-nav__list > .md-nav__item--nested > input.md-nav__toggle:not(:checked) ~ nav.md-nav > .md-nav__list {
   padding: 0 !important;
 }
-.md-sidebar--primary nav[aria-labelledby="__nav_2_label"] > .md-nav__list > .md-nav__item--nested > nav.md-nav .md-nav__item {
+.md-sidebar--primary nav[aria-labelledby="__nav_3_label"] > .md-nav__list > .md-nav__item--nested > nav.md-nav .md-nav__item {
   margin: 0 !important;
   padding: 0 !important;
 }
-.md-sidebar--primary nav[aria-labelledby="__nav_2_label"] > .md-nav__list > .md-nav__item--nested > nav.md-nav a.md-nav__link {
+.md-sidebar--primary nav[aria-labelledby="__nav_3_label"] > .md-nav__list > .md-nav__item--nested > nav.md-nav a.md-nav__link {
   font-size: 0.72rem;
   font-weight: 400;
   line-height: 1.35;
@@ -838,7 +838,7 @@ body,
   padding: 0.24rem 0.42rem !important;
 }
 /* 그룹 안의 소제목(유저 정보 / 초대·가입 관리): 하위 페이지보다 크고 굵게 */
-.md-sidebar--primary nav[aria-labelledby="__nav_2_label"] > .md-nav__list > .md-nav__item--nested > nav.md-nav label.md-nav__link {
+.md-sidebar--primary nav[aria-labelledby="__nav_3_label"] > .md-nav__list > .md-nav__item--nested > nav.md-nav label.md-nav__link {
   display: flex;
   align-items: center;
   font-size: 0.76rem;
@@ -850,16 +850,16 @@ body,
   margin: 0 !important;
   padding: 0.32rem 0.42rem 0.2rem !important;
 }
-.md-sidebar--primary nav[aria-labelledby="__nav_2_label"] > .md-nav__list > .md-nav__item--nested > nav.md-nav > .md-nav__list > .md-nav__item + .md-nav__item {
+.md-sidebar--primary nav[aria-labelledby="__nav_3_label"] > .md-nav__list > .md-nav__item--nested > nav.md-nav > .md-nav__list > .md-nav__item + .md-nav__item {
   margin-top: 0.3rem !important;
 }
-.md-sidebar--primary nav[aria-labelledby="__nav_2_label"] > .md-nav__list > .md-nav__item--nested > nav.md-nav nav.md-nav > .md-nav__list {
+.md-sidebar--primary nav[aria-labelledby="__nav_3_label"] > .md-nav__list > .md-nav__item--nested > nav.md-nav nav.md-nav > .md-nav__list {
   padding-left: 0.55rem !important;
 }
-.md-sidebar--primary nav[aria-labelledby="__nav_2_label"] > .md-nav__list > .md-nav__item--nested > nav.md-nav nav.md-nav a.md-nav__link:not(.md-nav__link--active) {
+.md-sidebar--primary nav[aria-labelledby="__nav_3_label"] > .md-nav__list > .md-nav__item--nested > nav.md-nav nav.md-nav a.md-nav__link:not(.md-nav__link--active) {
   color: var(--timely-gray-500);
 }
-[data-md-color-scheme="slate"] .md-sidebar--primary nav[aria-labelledby="__nav_2_label"] > .md-nav__list > .md-nav__item--nested > nav.md-nav { border-left-color: #3a3d40; }
+[data-md-color-scheme="slate"] .md-sidebar--primary nav[aria-labelledby="__nav_3_label"] > .md-nav__list > .md-nav__item--nested > nav.md-nav { border-left-color: #3a3d40; }
 
 /* ===========================================================================
  * 헤더 테마(팔레트) 토글 왼쪽에 '테마' 라벨 표시.

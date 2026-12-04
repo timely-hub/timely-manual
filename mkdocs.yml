@@ -4,6 +4,16 @@ site_url: https://timely-hub.github.io/timely-manual/
 
 nav:
   - 홈: index.md
+  - 유저 가이드:
+      - 개요: user/getting-started/overview.md
+      - 타임리 AI:
+          - AI 채팅: user/getting-started/ai-chat.md
+          - 프로젝트: user/getting-started/project.md
+          - 템플릿/챗봇: user/getting-started/templates-chatbot.md
+          - 스토어: user/getting-started/store.md
+          - 도구: user/getting-started/labs.md
+      - 타임리 에이전트: user/getting-started/agents.md
+      - 계정 설정: user/getting-started/my-account.md
   - 어드민 가이드:
       - 어드민 공지사항: admin/notice.md
       - 통계 대시보드: admin/stats.md
@@ -32,16 +42,6 @@ nav:
       - 운영 로그:
           - 감사 로그: admin/logs/audit.md
           - 대화 이력 조회: admin/logs/history.md
-  - 유저 가이드:
-      - 개요: user/getting-started/overview.md
-      - 타임리 AI:
-          - AI 채팅: user/getting-started/ai-chat.md
-          - 프로젝트: user/getting-started/project.md
-          - 템플릿/챗봇: user/getting-started/templates-chatbot.md
-          - 스토어: user/getting-started/store.md
-          - 도구: user/getting-started/labs.md
-      - 타임리 에이전트: user/getting-started/agents.md
-      - 계정 설정: user/getting-started/my-account.md
   - AI 모델별 특징 안내: ai-models.md
   - 영상 튜토리얼: tutorials.md
   - FAQ: faq.md

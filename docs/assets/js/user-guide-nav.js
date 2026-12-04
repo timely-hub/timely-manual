@@ -9,8 +9,8 @@ function initializeGuideNav() {
   // 우측 목차 리듬 스타일(공용)
   document.body.classList.add("timely-guide");
 
-  // 활성 가이드의 최상위 섹션 펼치기 (유저=__nav_3, 어드민=__nav_2)
-  const guideId = isUser ? "__nav_3" : "__nav_2";
+  // 활성 가이드의 최상위 섹션 펼치기 (유저=__nav_2, 어드민=__nav_3)
+  const guideId = isUser ? "__nav_2" : "__nav_3";
   const guide = document.getElementById(guideId);
   if (guide) {
     guide.checked = true;
@@ -20,7 +20,7 @@ function initializeGuideNav() {
 
   if (isUser) {
     // 유저 가이드: '타임리 AI' 하위 그룹은 열림/닫힘 상태를 탭 내에서 기억
-    const timelyAi = document.getElementById("__nav_3_2");
+    const timelyAi = document.getElementById("__nav_2_2");
     if (timelyAi) {
       const stateKey = "timely:user-guide:ai-expanded:" +
         window.location.pathname.split("/user/getting-started/")[0];
@@ -48,7 +48,7 @@ function initializeGuideNav() {
     }
   } else if (isAdmin) {
     // 어드민 가이드: '시작하기' 하위 그룹은 기본 펼침
-    const start = document.getElementById("__nav_2_1");
+    const start = document.getElementById("__nav_3_1");
     if (start) {
       start.checked = true;
       const submenu = start.parentElement.querySelector(":scope > nav.md-nav");

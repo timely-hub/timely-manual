@@ -10,14 +10,6 @@ hide:
 
 <div class="grid cards" markdown>
 
--   :material-shield-account-outline:{ .lg .middle } &nbsp; __어드민 가이드__
-
-    ---
-
-    통계 확인부터 유저·스페이스·크레딧·템플릿·챗봇 관리까지.
-
-    [:octicons-arrow-right-24: 어드민으로 시작하기](admin/stats.md)
-
 -   :material-account-outline:{ .lg .middle } &nbsp; __유저 가이드__
 
     ---
@@ -25,6 +17,14 @@ hide:
     AI 채팅, 템플릿, 도구 등 서비스 사용법 안내.
 
     [:octicons-arrow-right-24: 유저로 시작하기](user/getting-started/overview.md)
+
+-   :material-shield-account-outline:{ .lg .middle } &nbsp; __어드민 가이드__
+
+    ---
+
+    통계 확인부터 유저·스페이스·크레딧·템플릿·챗봇 관리까지.
+
+    [:octicons-arrow-right-24: 어드민으로 시작하기](admin/stats.md)
 
 </div>
 
