@@ -6,7 +6,7 @@
 
 타임리 AI 홈페이지 접속
 
-https://timelygpt.co.kr/main
+https://timelyai.io/main
 
 ![](../../assets/images/user-workspaces/img02.png)
 

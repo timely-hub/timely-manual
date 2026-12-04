@@ -139,7 +139,7 @@ extra:
   generator: false   # hide "Made with Material for MkDocs" footer line
   social:
     - icon: fontawesome/solid/house
-      link: https://www.timelygpt.co.kr/main
+      link: https://timelyai.io/main
       name: 타임리AI 홈페이지
 
 copyright: © Timely. All rights reserved.

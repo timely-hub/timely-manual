@@ -20,7 +20,7 @@
 
     서비스 소개와 기능 안내.
 
-    [timelygpt.co.kr](https://www.timelygpt.co.kr/main){ target="_blank" }
+    [timelyai.io](https://timelyai.io/main){ target="_blank" }
 
 </div>
 
