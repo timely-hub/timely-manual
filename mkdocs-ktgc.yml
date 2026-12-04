@@ -1,0 +1,16 @@
+# KTGC 판 사용설명서 — mkdocs.yml 을 그대로 물려받고, 여기 적은 것만 바꾼다.
+# 빌드 결과는 공통 판 아래 /ktgc/ 에 놓이고, KTGC 도메인(docs.timelyai.co.kr)이 그 경로로 연결된다.
+# 내용은 공통 판과 같고 주소만 KTGC 주소다. 페이지 안에서 KTGC 만 다르게 하는 법은 hooks/variants.py 맨 위 설명을 본다.
+INHERIT: mkdocs.yml
+
+site_url: https://timely-hub.github.io/timely-manual/ktgc/
+
+extra:
+  variant: ktgc
+  # 본문의 공식 주소를 KTGC 주소로 바꾼다(hello.timelyai.io 같은 하위 주소도 함께 바뀐다).
+  replace:
+    timelyai.io: timelyai.co.kr
+  social:
+    - icon: fontawesome/solid/house
+      link: https://timelyai.co.kr/main
+      name: 타임리AI 홈페이지

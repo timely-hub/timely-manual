@@ -2,8 +2,9 @@
 # preview.sh — 로컬에서 사이트를 띄우고 파일 저장 시 즉시 반영합니다.
 #
 # 사용법:
-#   ./preview.sh          공통 판(Azure·KTGC)
+#   ./preview.sh          공통 판(Azure)
 #   ./preview.sh ktec     KTEC 판
+#   ./preview.sh ktgc     KTGC 판
 #
 # 처음 실행하면 자동으로 가상환경(.venv)을 만들고 의존성을 설치한 뒤
 # http://127.0.0.1:8000 에 서버를 띄웁니다.
@@ -34,5 +35,6 @@ echo ""
 
 CONFIG=mkdocs.yml
 if [ "${1:-}" = "ktec" ]; then CONFIG=mkdocs-ktec.yml; echo "    (KTEC 판)"; fi
+if [ "${1:-}" = "ktgc" ]; then CONFIG=mkdocs-ktgc.yml; echo "    (KTGC 판)"; fi
 
 exec .venv/bin/mkdocs serve -f "$CONFIG" --dev-addr="127.0.0.1:${PORT}"

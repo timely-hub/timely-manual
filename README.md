@@ -26,6 +26,7 @@ Timely AI 서비스 **사용설명서** 사이트. 라이브: <https://timely-hu
 ```bash
 ./preview.sh          # 공통 판
 ./preview.sh ktec     # KTEC 판
+./preview.sh ktgc     # KTGC 판
 ```
 
 처음 실행할 땐 가상환경(`.venv`)을 자동으로 만들고 의존성을 설치합니다.
@@ -72,7 +73,7 @@ timely-manual/
 │   ├── tutorials.md, app.md, contact.md, privacy.md
 │   └── assets/                 # 이미지·CSS
 ├── mkdocs.yml                  # 사이드바·테마 설정
-├── preview.bat / preview.sh    # 로컬 미리보기 (KTEC 판: preview-ktec.bat / ./preview.sh ktec)
+├── preview.bat / preview.sh    # 로컬 미리보기 (KTEC 판: preview-ktec.bat / ./preview.sh ktec, KTGC 판: ./preview.sh ktgc)
 ├── README.md / CLAUDE.md       # 안내 문서
 └── scripts/                    # Notion 임포트·정리 스크립트
 ```

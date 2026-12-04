@@ -50,14 +50,15 @@ Timely AI 서비스 **사용설명서** 사이트 (MkDocs Material 기반).
 - **호스팅**: GitHub Pages (저장소: `timely-hub/timely-manual`)
 - **소스 모드**: Pages Settings → Source = **"GitHub Actions"**
 - **공개 URL**: https://timely-hub.github.io/timely-manual/
-- **빌드**: `.github/workflows/deploy.yml` 가 `master` 푸시마다 두 판을 빌드해 Pages 하나에 올림 — 공통 판(`mkdocs.yml`)은 루트, KTEC 판(`mkdocs-ktec.yml`)은 `/ktec/`.
+- **빌드**: `.github/workflows/deploy.yml` 가 `master` 푸시마다 세 판을 빌드해 Pages 하나에 올림 — 공통 판(`mkdocs.yml`)은 루트, KTEC 판(`mkdocs-ktec.yml`)은 `/ktec/`, KTGC 판(`mkdocs-ktgc.yml`)은 `/ktgc/`.
   KTEC 판 주소: https://timely-hub.github.io/timely-manual/ktec/ (환경별 도메인은 아래 「환경별 판」).
 - 변경 후 `master` 푸시 = 보통 30–60초 내 라이브 반영.
 - 푸시 후 워크플로 상태는 `gh run list --repo timely-hub/timely-manual --workflow=deploy.yml --limit 1`로 확인. Claude가 직접 보고할 것.
 
-## 환경별 판 (공통 / KTEC)
+## 환경별 판 (공통 / KTEC / KTGC)
 
-사용설명서는 **원본 하나**에서 두 판을 만든다. 공통 판 = Azure·KTGC 고객용, KTEC 판 = KTEC(디지털전환) 고객용.
+사용설명서는 **원본 하나**에서 세 판을 만든다. 공통 판 = Azure 고객용(docs.timelyai.io), KTEC 판 = KTEC(디지털전환) 고객용(docs.timely.ai.kr),
+KTGC 판 = KTGC 고객용(docs.timelyai.co.kr — 공통 판과 내용은 같고 주소만 `timelyai.co.kr`). KTGC 만 다르게 할 땐 아래 표의 `ktec` 자리에 `ktgc` 를 쓴다.
 KTEC 만 달라야 하는 부분은 페이지를 복사하지 말고 아래 방법으로 표시한다(세부 = `hooks/variants.py` 맨 위 설명).
 
 | 하고 싶은 것 | 방법 |
@@ -65,7 +66,7 @@ KTEC 만 달라야 하는 부분은 페이지를 복사하지 말고 아래 방�
 | KTEC 판에서만 빼기 | 빼려는 줄 위아래를 `<!-- ktec:hide -->` / `<!-- /ktec:hide -->` 로 감싼다 (표 줄 하나만 감싸도 됨) |
 | KTEC 판에만 넣기 | `<!-- ktec:only -->` / `<!-- /ktec:only -->` 로 감싼다 |
 | KTEC 판 캡처 바꾸기 | 같은 폴더에 `원래이름.ktec.png` 를 두면 KTEC 판은 그 파일을 쓴다 |
-| 본문 주소 | KTEC 판은 `timelyai.io` 가 자동으로 `timely.ai.kr` 로 바뀐다 (`mkdocs-ktec.yml` 의 `replace`) |
+| 본문 주소 | KTEC 판은 `timelyai.io` 가 자동으로 `timely.ai.kr` 로 바뀐다 (`mkdocs-ktec.yml` 의 `replace`), KTGC 판은 `timelyai.co.kr` 로(`mkdocs-ktgc.yml`). 주소가 찍힌 캡처는 `.ktec.png`·`.ktgc.png` 를 따로 둔다 |
 | 모델 안내·요금 표 | KTEC 판은 `mkdocs-ktec.yml` 의 `models_allowed` 에 없는 모델 줄이 자동으로 빠진다. KTEC 에 모델이 새로 열리면 거기에 이름을 더한다 |
 
 - 공통 판 내용을 고치면 KTEC 판에도 같이 반영된다. KTEC 판을 따로 고칠 일은 위 표시가 필요한 곳뿐.
@@ -158,7 +159,7 @@ python3 scripts/compact-empty-admonitions.py # 빈 본문 callout → 컴팩트 
 | OS | 명령 |
 |---|---|
 | 윈도우 | `preview.bat` 더블 클릭 (또는 cmd에서 실행) — KTEC 판은 `preview-ktec.bat` |
-| 맥/리눅스 | `./preview.sh` — KTEC 판은 `./preview.sh ktec` |
+| 맥/리눅스 | `./preview.sh` — KTEC 판은 `./preview.sh ktec`, KTGC 판은 `./preview.sh ktgc` |
 
 스크립트 동작:
 1. `.venv` 없으면 자동으로 만들고 `requirements.txt` 설치 (첫 실행 1~2분)
