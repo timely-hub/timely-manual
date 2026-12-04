@@ -58,14 +58,9 @@ function initializeGuideNav() {
   }
 
   if (isApi) {
-    // API 연동 가이드: 묶음 3개(시작하기·연동하기·레퍼런스)를 모두 펼쳐 둠
-    ["__nav_4_1", "__nav_4_2", "__nav_4_3"].forEach(function (id) {
-      const group = document.getElementById(id);
-      if (!group) return;
-      group.checked = true;
-      const submenu = group.parentElement.querySelector(":scope > nav.md-nav");
-      if (submenu) submenu.setAttribute("aria-expanded", "true");
-    });
+    // API 연동 가이드: 지금 보는 페이지가 든 묶음만 펼침(테마 기본 동작).
+    // 세 묶음을 다 펼치면 메뉴가 화면보다 길어져 스크롤바가 생기므로 강제로 펼치지 않는다.
+    document.body.classList.add("timely-api");
     // 탭이 숨겨져 있으므로, 들어온 곳인 '유저 가이드' 탭을 켜진 상태로 표시
     const userTab = document.querySelector(".md-tabs__list > .md-tabs__item:nth-child(2)");
     if (userTab) userTab.classList.add("md-tabs__item--active");

@@ -1271,3 +1271,7 @@ body:has(.overview-guide) .md-sidebar--secondary .md-nav--secondary > .md-nav__l
   color: var(--timely-gray-500);
 }
 [data-md-color-scheme="slate"] .md-sidebar--primary nav[aria-labelledby="__nav_4_label"] > .md-nav__list > .md-nav__item--nested > nav.md-nav { border-left-color: #3a3d40; }
+
+/* API 연동 가이드: 왼쪽 메뉴·오른쪽 목차의 스크롤바 막대는 숨김(휠·터치 스크롤은 그대로 됨) */
+.timely-api .md-sidebar__scrollwrap { scrollbar-width: none; }
+.timely-api .md-sidebar__scrollwrap::-webkit-scrollbar { display: none; }
