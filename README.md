@@ -11,7 +11,7 @@ Timely AI 서비스 **사용설명서** 사이트. 라이브: <https://timely-hu
 
 ### 윈도우
 
-저장소 폴더에서 **`preview.bat`** 을 더블 클릭하세요.
+저장소 폴더에서 **`preview.bat`** 을 더블 클릭하세요. KTEC 판을 보려면 **`preview-ktec.bat`** 을 더블 클릭하세요.
 
 처음 실행할 때 한 번만 자동으로 환경 설치가 일어나고(1–2분), 이후엔 즉시 서버가 뜹니다.
 브라우저는 자동으로 열려요. 종료는 검은 창에서 `Ctrl + C` 또는 그 창을 닫으면 됩니다.
@@ -24,7 +24,8 @@ Timely AI 서비스 **사용설명서** 사이트. 라이브: <https://timely-hu
 터미널에서:
 
 ```bash
-./preview.sh
+./preview.sh          # 공통 판
+./preview.sh ktec     # KTEC 판
 ```
 
 처음 실행할 땐 가상환경(`.venv`)을 자동으로 만들고 의존성을 설치합니다.
@@ -71,7 +72,7 @@ timely-manual/
 │   ├── tutorials.md, app.md, contact.md, privacy.md
 │   └── assets/                 # 이미지·CSS
 ├── mkdocs.yml                  # 사이드바·테마 설정
-├── preview.bat / preview.sh    # 로컬 미리보기
+├── preview.bat / preview.sh    # 로컬 미리보기 (KTEC 판: preview-ktec.bat / ./preview.sh ktec)
 ├── README.md / CLAUDE.md       # 안내 문서
 └── scripts/                    # Notion 임포트·정리 스크립트
 ```

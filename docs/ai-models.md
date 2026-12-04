@@ -26,14 +26,24 @@
 
 | 모델군 | 주요 특징 | 추천 대상 | 한줄 정리 |
 | --- | --- | --- | --- |
+<!-- ktec:only -->
+| **Tempus**<br>(Solar Open 기반) | 한국어 질의응답·요약·문서 작성에 쓸 수 있는 모델이에요. 사용해도 크레딧이 차감되지 않아요 | 크레딧 걱정 없이 일상 업무에 AI를 쓰려는 사용자 | 무료 |
+<!-- /ktec:only -->
 | **Upstage**<br>(Solar) | 한국어 문서 이해·생성에 강점을 가진 국내 AI 모델 계열로, 실무 문서·요약·질의응답에 적합 | 국내 기관, 교육·공공, 보고서·문서 중심 사용자 | 한국어 실무 우선 추천 |
 | **OpenAI**<br>(GPT) | 범용 성능부터 심층 추론·코딩까지 폭넓은 모델 구성을 제공 | 전 연령, 기업, 개발자, 콘텐츠 제작자 | 다재다능한 종합형 |
 | **Anthropic**<br>(Claude) | 긴 문맥 이해, 문서 분석, 자연스러운 글쓰기와 복잡한 추론에 강점 | 보고서·기획·정책·연구 업무 사용자 | 신뢰 기반 문서형 |
 | **Google**<br>(Gemini) | 긴 문서·멀티모달 이해와 빠른 Flash 계열을 함께 제공 | 리서처, 교육기관, 문서 분석 사용자 | 멀티모달 분석형 |
 | **X AI**<br>(Grok) | 고성능 추론, 빠른 응답, 코딩 등 용도별 모델이 명확 | 개발자, 기획자, 빠른 질의응답 사용자 | 속도·추론 선택형 |
 | **Mistral AI**<br>(Mistral) | 경량 범용부터 추론·코딩 특화까지 효율적인 모델 구성을 제공 | 개발자, 실무형 자동화 사용자 | 효율·개발 특화형 |
+<!-- ktec:hide -->
 | **Perplexity**<br>(Sonar) | 웹 검색 기반 답변과 출처 확인이 필요한 정보 탐색에 적합 | 리서처, 기자, 최신 정보 탐색 사용자 | 검색·출처 특화형 |
+<!-- /ktec:hide -->
+<!-- ktec:hide -->
 | **기타 전문 모델**<br>(Qwen · Llama · Kimi 등) | 다국어·장문·코딩 등 목적별로 특화된 모델 | 개발·연구·실험 및 특화 업무 사용자 | 목적 특화형 |
+<!-- /ktec:hide -->
+<!-- ktec:only -->
+| **기타 전문 모델**<br>(Llama 등) | 목적별로 특화된 모델 | 개발·연구·실험 및 특화 업무 사용자 | 목적 특화형 |
+<!-- /ktec:only -->
 
 ---
 
@@ -43,10 +53,25 @@
 | --- | --- |
 | 과제·리포트 요약 | Claude Sonnet 5.5 · Gemini 3.1 Pro · GPT 6.1 Terra · Solar Pro 4 |
 | 코딩·프로그래밍 | GPT 5.3 Codex · Codestral · Claude Sonnet 5.5 |
+<!-- ktec:hide -->
 | SNS 분석·트렌드 | Grok 4.7 · Perplexity Sonar |
+<!-- /ktec:hide -->
+<!-- ktec:only -->
+| SNS 분석·트렌드 | Grok 4.7 |
+<!-- /ktec:only -->
 | 비즈니스 회의 요약·문서화 | Claude Sonnet 5.5 · GPT 6.1 Terra · Solar Pro 4 |
+<!-- ktec:hide -->
 | AI 연구·커스터마이징 | Llama 4 Maverick · Mistral Large 4 · Qwen3.8 Max |
+<!-- /ktec:hide -->
+<!-- ktec:only -->
+| AI 연구·커스터마이징 | Llama 4 Maverick · Mistral Large 4 |
+<!-- /ktec:only -->
+<!-- ktec:hide -->
 | 실시간 정보 탐색·출처 기반 답변 | Perplexity Sonar · Gemini 3.1 Pro |
+<!-- /ktec:hide -->
+<!-- ktec:only -->
+| 실시간 정보 탐색·출처 기반 답변 | Gemini 3.1 Pro |
+<!-- /ktec:only -->
 
 ---
 
@@ -54,6 +79,16 @@
 
 모든 모델을 공급사별로 정리했어요. 추천 용도를 참고해 작업에 맞는 모델을 골라 보세요.
 
+<!-- ktec:only -->
+### ◆ Tempus
+
+> 💡 **Solar Open 기반** 모델로, **무료**로 쓸 수 있어요. 사용해도 크레딧이 차감되지 않으니 일상적인 한국어 업무에 부담 없이 활용해 보세요.
+
+| 모델명 | 주요 특징 |
+| --- | --- |
+| Tempus | Solar Open 기반 모델로, 한국어 질의응답·요약·문서 작성에 쓸 수 있어요. 사용해도 크레딧이 차감되지 않아요(무료). |
+
+<!-- /ktec:only -->
 ### ◆ Upstage
 
 > 💡 한국어 문서·보고서·행정자료·요약·질의응답 등 **국내 실무 중심 업무**에 우선 추천해요.

@@ -129,6 +129,10 @@ markdown_extensions:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
 
+# 환경별 변형(공통 / KTEC) — 구간 표시·주소·캡처·모델 표 거르기. 쓰는 법은 hooks/variants.py 맨 위.
+hooks:
+  - hooks/variants.py
+
 plugins:
   - search:
       lang:
@@ -136,6 +140,7 @@ plugins:
         - en
 
 extra:
+  variant: common    # KTEC 판은 mkdocs-ktec.yml 이 ktec 으로 바꾼다
   generator: false   # hide "Made with Material for MkDocs" footer line
   social:
     - icon: fontawesome/solid/house

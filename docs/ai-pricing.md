@@ -116,6 +116,9 @@
     | --- | ---: | ---: |
     | Solar Mini 4 | 0.045 | 0.18 |
     | Solar Pro 4 | 0.135 | 0.54 |
+<!-- ktec:only -->
+    | Tempus | 무료 | 무료 |
+<!-- /ktec:only -->
 
 === "Grok"
 
@@ -145,7 +148,12 @@
     | Kimi K3.1 Pro Highspeed | 3.6 | 18 |
     | Llama 4 Maverick | 0.315 | 0.9 |
 
+<!-- ktec:hide -->
 > Auto는 선택된 모델과 실제 사용량에 따라 크레딧이 달라져요. Perplexity Sonar는 텍스트 토큰 단가이며, 검색 비용이 생기면 별도로 더해져요.
+<!-- /ktec:hide -->
+<!-- ktec:only -->
+> Auto는 선택된 모델과 실제 사용량에 따라 크레딧이 달라져요.
+<!-- /ktec:only -->
 
 ---
 
@@ -250,8 +258,10 @@
 | Gemini Omni 1.1 Flash ⚠️ | 1080p | 136.836 |
 | Gemini Omni 1.1 Flash ⚠️ | 4K | 273.672 |
 
+<!-- ktec:hide -->
 > ⚠️ **Gemini Omni 1.1 Flash**는 **2026년 12월 3일 종료 예정**이에요. 이후에는 Gemini Omni 1.2 Flash를 이용해 주세요.
 >
+<!-- /ktec:hide -->
 > 영상 길이와 설정에 따라 총 차감 크레딧이 달라져요. 입력·편집 등 별도 비용은 포함하지 않았어요.
 
 ---

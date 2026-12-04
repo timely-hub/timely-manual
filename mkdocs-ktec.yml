@@ -1,0 +1,107 @@
+# KTEC 판 사용설명서 — mkdocs.yml 을 그대로 물려받고, 여기 적은 것만 바꾼다.
+# 빌드 결과는 공통 판 아래 /ktec/ 에 놓이고, KTEC 도메인(docs.timely.ai.kr)이 그 경로로 연결된다.
+# 페이지 안에서 KTEC 만 다르게 하는 법은 hooks/variants.py 맨 위 설명을 본다.
+INHERIT: mkdocs.yml
+
+site_url: https://timely-hub.github.io/timely-manual/ktec/
+
+extra:
+  variant: ktec
+  # 본문의 공식 주소를 KTEC 주소로 바꾼다(hello.timelyai.io 같은 하위 주소도 함께 바뀐다).
+  replace:
+    timelyai.io: timely.ai.kr
+  social:
+    - icon: fontawesome/solid/house
+      link: https://timely.ai.kr/main
+      name: 타임리AI 홈페이지
+  # 모델 표를 거르는 페이지(다른 페이지의 「모델」 표는 건드리지 않는다).
+  models_pages:
+    - ai-models.md
+    - ai-pricing.md
+  # KTEC 화면에 보이는 모델 — 「AI 모델별 특징 안내」「모델별 요금 안내」 표에서 여기 없는 모델 줄은 빠진다.
+  # 2026-12-04 KTEC 모델 카탈로그에서 보이던 81개. KTEC 에 모델이 새로 열리거나 내려가면 여기도 고친다.
+  models_allowed:
+    # 텍스트
+    - "Auto"
+    - "Claude Fable 5"
+    - "Claude Fable 5.1"
+    - "Claude Fable 5.2"
+    - "Claude Haiku 4.5"
+    - "Claude Haiku 5.5"
+    - "Claude Opus 4.6"
+    - "Claude Opus 4.7"
+    - "Claude Opus 4.8"
+    - "Claude Opus 5"
+    - "Claude Opus 5.5"
+    - "Claude Sonnet 4.6"
+    - "Claude Sonnet 5"
+    - "Claude Sonnet 5.5"
+    - "K-EXAONE 236B"
+    - "Gemini 3 Flash"
+    - "Gemini 3.1 Flash Lite"
+    - "Gemini 3.1 Pro"
+    - "Gemini 3.5 Flash"
+    - "Gemini 3.5 Flash Lite"
+    - "Gemini 3.6 Flash"
+    - "Gemini 3.7 Flash"
+    - "Gemini 3.8 Flash"
+    - "Gemini 4 Argon"
+    - "Gemini 4 Carbon"
+    - "Gemini 4 Hydrogen"
+    - "Grok 4.20 Fast Reasoning"
+    - "Grok 4.20 Non Reasoning"
+    - "Grok 4.3"
+    - "Grok 4.5"
+    - "Grok 4.6"
+    - "Grok 4.7"
+    - "Llama 4 Maverick"
+    - "Codestral"
+    - "Mistral Large"
+    - "Mistral Large 4"
+    - "Mistral Medium"
+    - "Mistral Small"
+    - "GPT-4.1"
+    - "GPT-4.1 mini"
+    - "GPT-4o"
+    - "GPT-4o mini"
+    - "GPT-5"
+    - "GPT-5 mini"
+    - "GPT-5 nano"
+    - "GPT-5.1"
+    - "GPT-5.2"
+    - "GPT-5.3 Codex"
+    - "GPT-5.4"
+    - "GPT-5.4 Mini"
+    - "GPT-5.4 Nano"
+    - "GPT-5.5"
+    - "GPT-5.5 Pro"
+    - "GPT-5.6 Luna"
+    - "GPT-5.6 Sol"
+    - "GPT-5.6 Terra"
+    - "GPT-6 Astra"
+    - "GPT-6 Luna"
+    - "GPT-6 Sol"
+    - "GPT-6.1 Sol"
+    - "GPT-6.1 Terra"
+    - "o3"
+    - "Tempus"
+    - "Solar Mini 4"
+    - "Solar Pro4"
+    # 이미지
+    - "Nano Banana (Gemini 2.5 Flash Image)"
+    - "Nano Banana 2 (Gemini 3.1 Flash Image)"
+    - "Nano Banana 2 Lite"
+    - "Nano Banana 2.1"
+    - "Nano Banana Pro (Gemini 3 Pro Image)"
+    - "Grok Imagine Image"
+    - "Grok Imagine Image 2.0"
+    - "GPT-Image 2"
+    - "GPT-Image 2.5 Flare"
+    - "GPT-Image 2.5 Sunburst"
+    - "GPT-Image 2.6 Flare"
+    - "GPT-Image 2.6 Sunburst"
+    # 영상
+    - "Gemini Omni 1.2 Flash"
+    - "Grok Imagine Video"
+    - "Grok Imagine Video 1.5"
+    - "Grok Imagine Video 1.5 Lite"

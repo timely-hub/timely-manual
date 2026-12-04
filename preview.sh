@@ -2,7 +2,8 @@
 # preview.sh — 로컬에서 사이트를 띄우고 파일 저장 시 즉시 반영합니다.
 #
 # 사용법:
-#   ./preview.sh
+#   ./preview.sh          공통 판(Azure·KTGC)
+#   ./preview.sh ktec     KTEC 판
 #
 # 처음 실행하면 자동으로 가상환경(.venv)을 만들고 의존성을 설치한 뒤
 # http://127.0.0.1:8000 에 서버를 띄웁니다.
@@ -31,4 +32,7 @@ echo "    파일을 저장하면 브라우저에서 자동으로 새로고침돼
 echo "    종료: Ctrl+C"
 echo ""
 
-exec .venv/bin/mkdocs serve --dev-addr="127.0.0.1:${PORT}"
+CONFIG=mkdocs.yml
+if [ "${1:-}" = "ktec" ]; then CONFIG=mkdocs-ktec.yml; echo "    (KTEC 판)"; fi
+
+exec .venv/bin/mkdocs serve -f "$CONFIG" --dev-addr="127.0.0.1:${PORT}"

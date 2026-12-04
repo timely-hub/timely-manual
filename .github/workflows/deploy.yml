@@ -30,8 +30,12 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Build site
+      # 공통 판(Azure·KTGC)은 루트, KTEC 판은 /ktec/ — 각 환경 도메인이 우리 인그레스에서 이 경로로 연결된다.
+      - name: Build site (공통)
         run: mkdocs build --strict --site-dir _site
+
+      - name: Build site (KTEC)
+        run: mkdocs build --strict -f mkdocs-ktec.yml --site-dir _site/ktec
 
       - uses: actions/upload-pages-artifact@v3
         with:
