@@ -1,11 +1,5 @@
 # 스페이스 설정
 
-<a class="notice-box" href="../../notice/">
-<span class="notice-box__tag">공지</span>
-<span class="notice-box__text"><strong>11월 25일 어드민 설정 개편 공지사항</strong><span>통계 대시보드·사이드바 개편과 대표 챗봇 기능이 추가돼요.</span></span>
-<span class="notice-box__more">자세히 보기 →</span>
-</a>
-
 **[스페이스 관리] > [스페이스 설정]**에서 우리 기관에 맞게 스페이스의 겉모습과 사용할 AI 모델을 정해요. 탭 5개로 나뉘어 있어요.
 
 | 탭 | 이런 걸 정해요 |

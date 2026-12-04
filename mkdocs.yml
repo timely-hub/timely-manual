@@ -15,7 +15,6 @@ nav:
       - 타임리 에이전트: user/getting-started/agents.md
       - 계정 설정: user/getting-started/my-account.md
   - 어드민 가이드:
-      - 어드민 공지사항: admin/notice.md
       - 통계 대시보드: admin/stats.md
       - 유저 관리:
           - 유저 정보:

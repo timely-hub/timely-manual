@@ -81,7 +81,6 @@ timely-manual/
 ├── docs/                            # 콘텐츠 (편집 대상)
 │   ├── index.md                     # 홈 (랜딩 — 어드민/유저 CTA + 입문 가이드 카드)
 │   ├── admin/                       # 어드민 트랙 — 어드민 설정 사이드바 순서와 동일
-│   │   ├── notice.md                # 어드민 공지사항
 │   │   ├── users/                   # 유저 관리 — settings · groups (유저 정보) / invite-codes · invite-history · signup (초대·가입 관리)
 │   │   ├── space/                   # 스페이스 관리 — settings (스페이스 설정) · security (스페이스 보안)
 │   │   ├── templates/               # 템플릿 관리 — recommend (추천 템플릿 관리) · groups (템플릿 그룹 관리)
