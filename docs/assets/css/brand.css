@@ -1192,3 +1192,82 @@ body:has(.overview-guide) .md-sidebar--secondary .md-nav--secondary > .md-nav__l
 body:has(.overview-guide) .md-sidebar--secondary .md-nav--secondary > .md-nav__list > .md-nav__item > .md-nav > .md-nav__list > .md-nav__item > a.md-nav__link .md-ellipsis::before {
   content: counter(toc-section) "-" counter(toc-subsection) ". ";
 }
+
+/* ===========================================================================
+ * API 연동 가이드 — 상단 탭 없이 따로 떨어진 섹션 (위에서 4번째, __nav_4).
+ * 유저 가이드 메뉴의 「API 연동 가이드」 링크로 들어온다. 탭 순서가 바뀌면 번호(4)도 같이 바꿀 것.
+ * ======================================================================== */
+/* 상단 탭에서는 숨김 */
+.md-tabs__list > .md-tabs__item:nth-child(4) { display: none; }
+/* 모바일 서랍 메뉴에서도, API 가이드를 보고 있지 않을 때는 숨김 */
+@media screen and (max-width: 76.234375em) {
+  .md-nav--primary > .md-nav__list > .md-nav__item:nth-child(4):not(.md-nav__item--active) { display: none; }
+}
+/* 왼쪽 메뉴 모양 — 어드민 가이드(__nav_3) 규칙을 그대로 복사 */
+.md-sidebar--primary nav[aria-labelledby="__nav_4_label"] > .md-nav__title {
+  padding-bottom: 0.65rem;
+  margin-bottom: 0.5rem;
+}
+.md-sidebar--primary nav[aria-labelledby="__nav_4_label"] > .md-nav__list > .md-nav__item {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+.md-sidebar--primary nav[aria-labelledby="__nav_4_label"] > .md-nav__list > .md-nav__item > a.md-nav__link,
+.md-sidebar--primary nav[aria-labelledby="__nav_4_label"] > .md-nav__list > .md-nav__item > label.md-nav__link {
+  color: var(--md-default-fg-color);
+  display: flex;
+  align-items: center;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1.35;
+  text-transform: none;
+  margin: 0 !important;
+  padding: 0.35rem 0.45rem !important;
+}
+.md-sidebar--primary nav[aria-labelledby="__nav_4_label"] > .md-nav__list > .md-nav__item--nested > nav.md-nav {
+  border-left: 1px solid var(--timely-gray-200);
+  margin: 0.05rem 0 0.25rem 0.55rem !important;
+  padding: 0.05rem 0 0.05rem 0.7rem;
+}
+.md-sidebar--primary nav[aria-labelledby="__nav_4_label"] > .md-nav__list > .md-nav__item--nested > input.md-nav__toggle:not(:checked) ~ nav.md-nav {
+  margin: 0 !important;
+  padding: 0 !important;
+  border-left-width: 0;
+}
+.md-sidebar--primary nav[aria-labelledby="__nav_4_label"] > .md-nav__list > .md-nav__item--nested > input.md-nav__toggle:not(:checked) ~ nav.md-nav > .md-nav__list {
+  padding: 0 !important;
+}
+.md-sidebar--primary nav[aria-labelledby="__nav_4_label"] > .md-nav__list > .md-nav__item--nested > nav.md-nav .md-nav__item {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+.md-sidebar--primary nav[aria-labelledby="__nav_4_label"] > .md-nav__list > .md-nav__item--nested > nav.md-nav a.md-nav__link {
+  font-size: 0.72rem;
+  font-weight: 400;
+  line-height: 1.35;
+  margin: 0 !important;
+  padding: 0.24rem 0.42rem !important;
+}
+.md-sidebar--primary nav[aria-labelledby="__nav_4_label"] > .md-nav__list > .md-nav__item--nested > nav.md-nav label.md-nav__link {
+  display: flex;
+  align-items: center;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  text-transform: none;
+  line-height: 1.35;
+  color: var(--md-default-fg-color);
+  margin: 0 !important;
+  padding: 0.32rem 0.42rem 0.2rem !important;
+}
+.md-sidebar--primary nav[aria-labelledby="__nav_4_label"] > .md-nav__list > .md-nav__item--nested > nav.md-nav > .md-nav__list > .md-nav__item + .md-nav__item {
+  margin-top: 0.3rem !important;
+}
+.md-sidebar--primary nav[aria-labelledby="__nav_4_label"] > .md-nav__list > .md-nav__item--nested > nav.md-nav nav.md-nav > .md-nav__list {
+  padding-left: 0.55rem !important;
+}
+.md-sidebar--primary nav[aria-labelledby="__nav_4_label"] > .md-nav__list > .md-nav__item--nested > nav.md-nav nav.md-nav a.md-nav__link:not(.md-nav__link--active) {
+  color: var(--timely-gray-500);
+}
+[data-md-color-scheme="slate"] .md-sidebar--primary nav[aria-labelledby="__nav_4_label"] > .md-nav__list > .md-nav__item--nested > nav.md-nav { border-left-color: #3a3d40; }

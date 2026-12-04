@@ -42,6 +42,28 @@ nav:
       - 운영 로그:
           - 감사 로그: admin/logs/audit.md
           - 대화 이력 조회: admin/logs/history.md
+  # 상단 탭 없이 따로 떨어진 섹션 — 탭은 brand.css 에서 숨기고,
+  # 유저 가이드 메뉴의 「타임리 에이전트」 아래 링크(hooks/api_nav_link.py)로 들어온다.
+  # 이 섹션의 순서(위에서 4번째)를 바꾸면 brand.css·user-guide-nav.js 의 번호도 같이 바꿀 것.
+  - API 연동 가이드:
+      - 시작하기:
+          - 개요: api/overview.md
+          - 인증: api/getting-started/authentication.md
+          - 모델 목록: api/getting-started/models.md
+      - 연동하기:
+          - OpenAI SDK: api/integrations/openai-sdk.md
+          - Anthropic SDK (Claude): api/integrations/anthropic-sdk.md
+          - Google Gen AI SDK (Gemini): api/integrations/gemini-sdk.md
+          - Solar (Upstage): api/integrations/solar.md
+          - curl: api/integrations/curl.md
+          - LangChain: api/integrations/langchain.md
+          - OpenCode: api/integrations/opencode.md
+      - 레퍼런스:
+          - 지원 범위: api/reference/support.md
+          - 에러: api/reference/errors.md
+          - 호출 제한: api/reference/rate-limit.md
+          - 요금과 크레딧: api/reference/pricing.md
+          - 기존 OpenAI 호환 모드에서 옮기기: api/reference/migration.md
   - AI 모델별 특징 안내: ai-models.md
   - 영상 튜토리얼: tutorials.md
   - FAQ: faq.md
@@ -132,6 +154,7 @@ markdown_extensions:
 # 환경별 변형(공통 / KTEC) — 구간 표시·주소·캡처·모델 표 거르기. 쓰는 법은 hooks/variants.py 맨 위.
 hooks:
   - hooks/variants.py
+  - hooks/api_nav_link.py   # 유저 가이드 메뉴에 「API 연동 가이드」 링크 한 줄
 
 plugins:
   - search:

@@ -4,13 +4,14 @@ function initializeGuideNav() {
   const path = window.location.pathname;
   const isUser = /\/user\/getting-started\//.test(path);
   const isAdmin = /\/admin\//.test(path);
-  if (!isUser && !isAdmin) return;
+  const isApi = path.indexOf("/api/") !== -1;
+  if (!isUser && !isAdmin && !isApi) return;
 
   // 우측 목차 리듬 스타일(공용)
   document.body.classList.add("timely-guide");
 
   // 활성 가이드의 최상위 섹션 펼치기 (유저=__nav_2, 어드민=__nav_3)
-  const guideId = isUser ? "__nav_2" : "__nav_3";
+  const guideId = isUser ? "__nav_2" : isAdmin ? "__nav_3" : "__nav_4"; // API 연동 가이드 = __nav_4 (탭 없는 섹션)
   const guide = document.getElementById(guideId);
   if (guide) {
     guide.checked = true;
@@ -54,6 +55,20 @@ function initializeGuideNav() {
       const submenu = start.parentElement.querySelector(":scope > nav.md-nav");
       if (submenu) submenu.setAttribute("aria-expanded", "true");
     }
+  }
+
+  if (isApi) {
+    // API 연동 가이드: 묶음 3개(시작하기·연동하기·레퍼런스)를 모두 펼쳐 둠
+    ["__nav_4_1", "__nav_4_2", "__nav_4_3"].forEach(function (id) {
+      const group = document.getElementById(id);
+      if (!group) return;
+      group.checked = true;
+      const submenu = group.parentElement.querySelector(":scope > nav.md-nav");
+      if (submenu) submenu.setAttribute("aria-expanded", "true");
+    });
+    // 탭이 숨겨져 있으므로, 들어온 곳인 '유저 가이드' 탭을 켜진 상태로 표시
+    const userTab = document.querySelector(".md-tabs__list > .md-tabs__item:nth-child(2)");
+    if (userTab) userTab.classList.add("md-tabs__item--active");
   }
 
   // 현재 페이지의 본문 목차는 좌측 사이드바에서 접어 둠
