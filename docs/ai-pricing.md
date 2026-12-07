@@ -27,7 +27,7 @@
 </div>
 </div>
 
-> 📌 **2026년 11월 20일 기준** 일반 유료 이용 단가예요. 단가와 제공 모델은 바뀔 수 있어요.
+> 📌 **2026년 12월 7일 기준** 일반 유료 이용 단가예요. 단가와 제공 모델은 바뀔 수 있어요.
 
 !!! info "이용 전 확인해 주세요"
 
@@ -64,15 +64,19 @@
     | GPT-5.4 | 2.25 | 13.5 |
     | GPT-5.2 | 1.575 | 12.6 |
     | GPT-5.1 | 1.125 | 9 |
-    | GPT-5 | 1.125 | 9 |
-    | GPT-5 mini | 0.225 | 1.8 |
-    | GPT-5 nano | 0.045 | 0.36 |
+    | GPT-5 ⚠️ | 1.125 | 9 |
+    | GPT-5 mini ⚠️ | 0.225 | 1.8 |
+    | GPT-5 nano ⚠️ | 0.045 | 0.36 |
     | GPT-4.1 mini | 0.36 | 1.44 |
     | GPT-4.1 | 1.8 | 7.2 |
     | GPT-4o mini | 0.135 | 0.54 |
     | GPT-4o | 2.25 | 9 |
-    | o3 | 1.8 | 7.2 |
+    | o3 ⚠️ | 1.8 | 7.2 |
     | GPT-5.3 Codex | 1.575 | 12.6 |
+    | GPT-6.1 Sol Healthcare | 1.8 | 9 |
+    | GPT-6.2 Sol Healthcare | 1.8 | 9 |
+
+    ⚠️ **GPT-5 · GPT-5 mini · GPT-5 nano · o3**는 **2026년 12월 11일 종료 예정**이에요.
 
 === "Claude"
 
@@ -89,7 +93,6 @@
     | Claude Opus 4.6 | 4.5 | 22.5 |
     | Claude Sonnet 5.5 | 1.8 | 9 |
     | Claude Sonnet 4.6 | 2.7 | 13.5 |
-    | Claude Sonnet 4.5 | 2.7 | 13.5 |
     | Claude Haiku 4.5 | 0.9 | 4.5 |
     | Claude Haiku 5.5 | 0.09 | 0.45 |
 
@@ -116,6 +119,7 @@
     | --- | ---: | ---: |
     | Solar Mini 4 | 0.045 | 0.18 |
     | Solar Pro 4 | 0.135 | 0.54 |
+    | Solar Mini 4.5 | 0.009 | 0.036 |
 <!-- ktec:only -->
     | Tempus | 무료 | 무료 |
 <!-- /ktec:only -->
@@ -139,7 +143,7 @@
     | Mistral Small | 0.135 | 0.54 |
     | Mistral Medium | 1.35 | 6.75 |
     | Mistral Large | 0.45 | 1.35 |
-    | Magistral Small | 0.135 | 0.54 |
+    | Magistral Small (KT 전용) | 0.135 | 0.54 |
     | Codestral | 0.27 | 0.81 |
     | Mistral Large 4 | 0.63 | 1.89 |
     | Qwen3.8 Max | 1.8 | 5.4 |
@@ -198,8 +202,6 @@
     | 모델 | 1장 생성 크레딧 범위 | 입력 (1,000토큰당) |
     | --- | ---: | ---: |
     | GPT-Image 2 | 4.5~189.9 | 4.5 |
-    | GPT-Image 1.5 | 8.1~180 | 4.5 |
-    | GPT-Image 1 Mini | 4.5~46.8 | 1.8 |
     | GPT-Image 2.5 Flare | 4.266~47.412 | 4.5 |
     | GPT-Image 2.5 Sunburst | 4.266~47.412 | 4.5 |
     | GPT-Image 2.6 Flare | 17.928~47.412 | 4.5 |
@@ -254,14 +256,7 @@
 | Gemini Omni 1.2 Flash | 기본 | 62.5536 |
 | Gemini Omni 1.2 Flash | 1080p | 93.8304 |
 | Gemini Omni 1.2 Flash | 4K | 187.6608 |
-| Gemini Omni 1.1 Flash ⚠️ | 기본 | 91.224 |
-| Gemini Omni 1.1 Flash ⚠️ | 1080p | 136.836 |
-| Gemini Omni 1.1 Flash ⚠️ | 4K | 273.672 |
 
-<!-- ktec:hide -->
-> ⚠️ **Gemini Omni 1.1 Flash**는 **2026년 12월 3일 종료 예정**이에요. 이후에는 Gemini Omni 1.2 Flash를 이용해 주세요.
->
-<!-- /ktec:hide -->
 > 영상 길이와 설정에 따라 총 차감 크레딧이 달라져요. 입력·편집 등 별도 비용은 포함하지 않았어요.
 
 ---
